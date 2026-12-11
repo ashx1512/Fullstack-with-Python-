@@ -1,0 +1,11 @@
+# Python
+\_\_pycache\_\_/
+\*.pyc
+venv/
+.env
+# Editors
+.vscode/
+.idea/
+# OS
+.DS\_Store
+Thumbs.db
