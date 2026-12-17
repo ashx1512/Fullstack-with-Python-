@@ -9,3 +9,5 @@ venv/
 # OS
 .DS\_Store
 Thumbs.db
+.venv/
+db.sqlite3
