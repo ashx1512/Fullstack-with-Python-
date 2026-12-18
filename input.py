@@ -43,20 +43,38 @@
 # print(words)
 
 # person = {"name": "Alice", "age": 30, "city": "New York"}
+# print(person)
 # person["Email"] = "alice@gmail.com"
 # person["Phone"] = "123-456-7890"
 # print(person)
-# del person["city"]
-# print(person)
 # taken_out = person.pop("age")
 # print(taken_out, person)
+# print(person["name"])
+# del person["Email"]
+# print(person)
+# if (person["city"] == "New York"):
+#     print("Alice lives in America.")
+# else:
+#     print("Alice does not live in New York.")
+# print(person.get("Email", "Alice ko email xaina yesma."))  
+# print(person.get("Village", "Not found"))
+# print(person["name"])
+# print(person)
+# print(person.values())
+# print(person.items())
+# print(person.keys())
 
-nums = {1,2,2,3,3,3}
-print(nums)
-# a = set(nums)
-# print(a)
-# nums.add(4)
-# nums.discard(2)
+# nums = {1,2,2,3,3,3}
 # print(nums)
-b = nums.pop()
-print(b, nums)
+# # a = set(nums)
+# # print(a)
+# # nums.add(4)
+# # nums.discard(2)
+# # print(nums)
+# b = nums.pop()
+# print(b, nums)
+names = ["Asha", "Ravi", "Maya"]
+scores = [90, 75, 82]
+
+for name, score in zip(names, scores):        # two lists together
+    print(name,":", score)
